@@ -42,7 +42,7 @@ public sealed partial class ReplayLoadManager
         EntityUid uid;
         try
         {
-            uid = _entMan.SpawnEntity(prototype, MapCoordinates.Nullspace);
+            uid = _entMan.Spawn(prototype);
         }
         catch (Exception e)
         {
